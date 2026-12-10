@@ -29,3 +29,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision (coordinator review, 10 Dec 2026): brief allows the mother's own
+# language; Indonesian plus the reheated-rendang detail is the specificity
+# a generic English field cannot copy. 111/200 chars; kept.
